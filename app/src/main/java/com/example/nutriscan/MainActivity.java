@@ -14,40 +14,47 @@ import com.journeyapps.barcodescanner.ScanOptions;
 
 public class MainActivity extends AppCompatActivity {
 
-    private final ActivityResultLauncher<ScanOptions> barcodeLauncher = registerForActivityResult(new ScanContract(),
-            result -> {
-                if (result.getContents() == null) {
-                    // User cancelled the scan
-                    Toast.makeText(this, "Scan Cancelled", Toast.LENGTH_LONG).show();
-                } else {
-                    // Scan successful!
-                    String scannedCode = result.getContents();
-                    Toast.makeText(this, "Scanned: " + scannedCode, Toast.LENGTH_LONG).show();
-                    // Start a new activity to ask personalized questions or show results
-                    startAnalysisActivity(scannedCode);
-                }
-            });
+    private ActivityResultLauncher<ScanOptions> barcodeLauncher;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Initialize the Button for scanning
-        Button scanButton = findViewById(R.id.btn_now);
-        scanButton.setOnClickListener(v -> startScanner());
+        barcodeLauncher = registerForActivityResult(new ScanContract(),
+                result -> {
+                    if (result.getContents() == null) {
+                        // User cancelled the scan
+                        Toast.makeText(this, "Scan Cancelled", Toast.LENGTH_LONG).show();
+                    } else {
+                        // Scan successful!
+                        String scannedCode = result.getContents();
+                        Toast.makeText(this, "Scanned: " + scannedCode, Toast.LENGTH_LONG).show();
+                        // Start a new activity to ask personalized questions or show results
+                        startAnalysisActivity(scannedCode);
+                    }
+                });
 
-        // Initialize the Button for the profile
-        Button profileButton = findViewById(R.id.btn_profile);
-        profileButton.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, ProfileActivity.class);
-            startActivity(intent);
-        });
+        // Initialize the Button
+        Button scanButton = findViewById(R.id.btn_now);
+        // Set the click listener for the scanner
+        scanButton.setOnClickListener(v -> startScanner());
 
         // Initialize the info logo ImageView
         ImageView infoLogo = findViewById(R.id.iv_info_logo);
+        // Set the click listener for the info logo
         if (infoLogo != null) {
             infoLogo.setOnClickListener(v -> showInfoDialog());
+        }
+
+        // Initialize the profile icon ImageView
+        ImageView profileIcon = findViewById(R.id.iv_profile_icon);
+        // Set the click listener for the profile icon
+        if (profileIcon != null) {
+            profileIcon.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, ProfileActivity.class);
+                startActivity(intent);
+            });
         }
     }
 
@@ -85,7 +92,7 @@ public class MainActivity extends AppCompatActivity {
                 .show();
     }
 
-    /*
+    /**
      * Method to start the next activity for analysis and questions.
      * @param barcode The scanned barcode string.
      */

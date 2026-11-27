@@ -1,18 +1,19 @@
 <resources>
-    <string name="app_name">Nutriscan</string>
-    <string name="scanned_barcode_label">Scanned Barcode: </string>
-    <string name="barcode_placeholder">Scanned Barcode will appear here</string>
-
-    <!-- Profile Activity Strings -->
-    <string name="create_your_profile">Create Your Profile</string>
-    <string name="name_hint">Name</string>
-    <string name="age_hint">Age</string>
-    <string name="gender_label">Gender</string>
-    <string name="allergies_hint">Allergies (e.g., peanuts, gluten)</string>
-    <string name="save_and_continue">Save and Continue</string>
-    <string-array name="gender_array">
-        <item>Male</item>
-        <item>Female</item>
-        <item>Other</item>
-    </string-array>
+    <string name="app_name">NutriScan</string>
+    <string name="info_icon">Information Icon</string>
+    <string name="profile_icon">User Profile</string>
+    <string name="welcome_message">Welcome</string>
+    <string name="welcome_subtitle">NutriScan instantly analyzes food ingredients and provides health advice based on your Profile and allergies.</string>
+    <string name="scan_button_text">Let\'s Scan</string>
+    <string name="app_logo_description">Application Logo</string>
+    <string name="scan_results_for">Scan Results for \"%1$s\"</string>
+    <string name="red">RED</string>
+    <string name="unhealthy_stop">Unhealthy (STOP): Directly conflicts with health recommendations.</string>
+    <string name="personalized_advice">Personalized Advice</string>
+    <string name="sample_personalized_advice">Hi Rr, Based on the product\'s 45g of sugar and your age, this product is marked **RED**. It contains known harmful ingredients and high sugar.</string>
+    <string name="harmful_ingredients_detected">Harmful Ingredients Detected</string>
+    <string name="sample_harmful_ingredients">• **High Fructose Corn Syrup:** Excess sugar, not recommended for your age.\n\n• **Red Dye #40:** Linked to hyperactivity; avoid if possible.</string>
+    <string name="healthier_alternative_suggested">Healthier Alternative Suggested</string>
+    <string name="sample_healthier_alternative">Try a healthier option like fresh fruit or sparkling water.</string>
+    <string name="ingredient_tabs">Ingredient Tabs</string>
 </resources>

@@ -6,4 +6,10 @@
     <color name="my_background_overlay">#80190E80</color>
     <color name="my_primary">#F2661773</color>
     <color name="my_secondary">#7920D3</color>
+    
+    <!-- Custom colors for the ZXing scanner -->
+    <color name="zxing_custom_possible_result_points">#C0FFC0</color>
+    <color name="zxing_custom_result_view">#B0000000</color>
+    <color name="zxing_custom_viewfinder_laser">#FF0000</color>
+    <color name="zxing_custom_viewfinder_mask">#60000000</color>
 </resources>
