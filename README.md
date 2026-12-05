@@ -290,9 +290,20 @@ NutriScan/
 
 ## 📸 Screenshots
 
-Screenshots can be added here to show the app's main screen, barcode scanner, analysis form, results, profile, and ingredient-language tabs.
+### Home Screen
+![NutriScan Home Page](Screenshots/Nutriscan_HomePage.jpeg)
 
-> Add screenshots to a `screenshots/` folder in the repository and replace this section with image links when they're available.
+### Barcode Scanner
+![NutriScan Scanner](Screenshots/Nutriscan_ScannerPage.jpeg)
+
+### Health Analysis Results
+
+| Green Result | Orange Result | Red Result |
+|---|---|---|
+| ![Green Result](Screenshots/Nutriscan_GreenResult.jpeg) | ![Orange Result](Screenshots/Nutriscan_OrangeResult.jpeg) | ![Red Result](Screenshots/Nutriscan_RedResult.jpeg) |
+
+### Language Selection
+![Language Section](Screenshots/Nutriscan_LanguageSection.jpeg)
 
 ---
 
